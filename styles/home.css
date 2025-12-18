@@ -1,0 +1,176 @@
+body {
+  font-family: Roboto, Arial, Helvetica, sans-serif;
+  padding-top: 100px;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+
+a{
+  text-decoration: none;
+}
+
+.nav-bar {
+  width: 1500px;
+  top: 0;
+  z-index: 100;
+  margin: auto;
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px;
+  border-bottom: 1px solid black;
+  padding-bottom: 20px;
+  background-color: white;
+}
+
+.search-section {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.whish-list-icon,
+.search-icon,
+.cart-icon {
+  display: inline-block;
+  width: 30px;
+  border: none;
+  border-radius: 50%;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+.logo {
+  display: inline-block;
+  font-size: 35px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-right: 200px;
+  font-weight: bold;
+}
+
+.home,
+.about,
+.sign-up {
+  display: inline-block;
+  font-size: 17px;
+  background-color: white;
+  border: none;
+  cursor: pointer;
+  padding: 10px 20px;
+  margin-right: 25px;
+}
+
+.search-section {
+  background-color: rgb(234, 232, 232);
+  margin-left: 200px;
+  margin-right: 150px;
+  width: 350px;
+  border-radius: 5px;
+}
+
+.input {
+  width: 80%;
+  padding: 10px;
+  background-color: rgb(233, 232, 232);
+  border: none;
+}
+
+.search-icon {
+  width: 12%;
+}
+
+.cart-icon {
+  margin-left: 30px;
+  width: 40px;
+}
+
+/* styling products section */
+
+.products-container {
+  width: 1500px;
+  margin: 10px auto;
+  padding: 10px;
+  text-align: center;
+}
+
+.product {
+  width: 200px;
+  padding: 10px;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.15);
+  position: relative;
+  display: inline-block;
+  margin-right: 35px;
+  margin-bottom: 35px;
+}
+
+.product-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.product-title {
+  font-weight: bold;
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.product-price {
+  color: red;
+  font-weight: bold;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.add-to-cart {
+  width: 100%;
+  text-align: center;
+  background-color: black;
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  padding: 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.add-to-cart:hover {
+  background-color: #db4444;
+}
+
+.whish-list-btn {
+  width: 30px;
+  background-color: rgb(255, 255, 255);
+  border: none;
+  position: absolute;
+  top: 5%;
+  right: 8%;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.notification {
+  width: 250px;
+  background-color: lightgreen;
+  color: white;
+  position: absolute;
+}
+
+
+/* footer */
+.footer{
+  padding: 20px;
+  width: 1500px;
+  border-top: 1px solid black;
+  text-align: center;
+  margin: auto;
+  margin-top: 50px;
+}
+
+.footer-content{
+  font-size: 17px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
